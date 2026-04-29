@@ -1,16 +1,21 @@
-## Hi there 👋
+# Zandt Lavish
 
-<!--
-**ZandtLavish/ZandtLavish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Security-minded developer · Python · AI/ML`
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
+Pentester with a growing interest in self-directed software development. I spend most of my time with Python for automation, tooling, and increasingly, machine learning. Currently building out this profile as I transition more into AI/ML-focused projects.
+
+### Stack & Interests
+`Python` · `Penetration Testing` · `Machine Learning` · `Reverse Engineering`
+
+---
+
+### Currently
+→ Deepening Python skillset for LLM integration and ML pipelines  
+→ Exploring offensive security tooling with Python
+→ Repos incoming, working on a few things worth sharing
+
+### What's coming
+AI/ML projects, security tooling, and automation scripts. Watch this space.
