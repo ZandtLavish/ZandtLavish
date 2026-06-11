@@ -1,14 +1,14 @@
 # Zandt Lavish
 
-`Security-minded developer · Python · AI/ML`
+`Security-minded developer · AI/ML · Python`
 
 ---
 
 ### About
-Pentester with a growing interest in self-directed software development. I spend most of my time with Python for automation, tooling, and increasingly, machine learning. Currently building out this profile as I transition more into AI/ML-focused projects.
+AI consultant and former pentester. I spend most of my time with Python for automation, tooling, and increasingly, machine learning. Currently building out this profile as I transition more into AI/ML-focused projects.
 
 ### Stack & Interests
-`Python` · `Penetration Testing` · `Machine Learning` · `Reverse Engineering`
+`Python` · `Machine Learning` · `Reverse Engineering` · `Penetration Testing`
 
 ---
 
